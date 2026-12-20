@@ -1,7 +1,7 @@
 namespace editor_rules;
 
 import std;
-import .internal.core;
+import .internal.editor_rules_core;
 
 struct EditorRules {
     ok:           bool = false,
@@ -20,7 +20,7 @@ fn rules_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn load_rules(indent_size: i64, use_spaces: bool, eol_mode: i64, max_line_len: i64) -> EditorRules {
-    if indent_size < 1 || indent_size > 8 || !core::valid_eol(eol_mode) {
+    if indent_size < 1 || indent_size > 8 || !editor_rules_core::valid_eol(eol_mode) {
         return EditorRules { ok: false, rc: 1, .. };
     }
     if max_line_len < 20 || max_line_len > 1000 {
