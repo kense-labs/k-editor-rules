@@ -1,6 +1,6 @@
 # k-editor-rules
 
-K1273 · 编辑行为配置 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1273 · 编辑行为配置 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 编辑器行为规则（缩进风格、行尾符、最大行宽）验证与合并器，拒绝非法缩进宽度或未知行尾模式。
 
@@ -11,7 +11,7 @@ K1273 · 编辑行为配置 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import editor_rules;`：
 
 ```sh
-k add kense-labs/k-editor-rules --version "^0.1.0"
+k add kense-labs/k-editor-rules --version "^0.1.1"
 k lock
 k audit
 ```
