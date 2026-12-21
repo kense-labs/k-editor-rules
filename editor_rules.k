@@ -12,14 +12,14 @@ struct EditorRules {
     max_line_len: i64  = 100,
 }
 
-fn rules_diagnostic(rc: i64) -> const u8[:] {
+inline fn rules_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_indent_or_eol"; }
     if rc == 2 { return "invalid_max_line_length"; }
     return "unknown_error";
 }
 
-fn load_rules(indent_size: i64, use_spaces: bool, eol_mode: i64, max_line_len: i64) -> EditorRules {
+inline fn load_rules(indent_size: i64, use_spaces: bool, eol_mode: i64, max_line_len: i64) -> EditorRules {
     if indent_size < 1 || indent_size > 8 || !editor_rules_core::valid_eol(eol_mode) {
         return EditorRules { ok: false, rc: 1, .. };
     }
